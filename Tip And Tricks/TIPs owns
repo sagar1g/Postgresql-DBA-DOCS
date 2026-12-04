@@ -1,0 +1,11 @@
+1. When you replication lag keep increse on server:- 
+
+1. check if primary is in idle state:- 
+SELECT pg_current_wal_lsn();
+
+Run it twice, a minute apart. If the value does not change, no WAL is being written, which explains the growing timestamp.
+
+2.Test it with a heartbeat
+
+SELECT pg_switch_wal();
+-- or make a tiny committed change, e.g. in a small heartbeat table
