@@ -1,4 +1,4 @@
-**ERROR**:-
+**ERROR** :-
 2026-12-14 12:13:37 IST[1884]:[71424-1]user=,db=,app=,client= LOG:  archive command failed with exit code 1
 2026-12-14 12:13:37 IST[1884]:[71425-1]user=,db=,app=,client= DETAIL:  The failed archive command was: test ! -f /backup/archive/000000010000000B000000F3 && cp pg_wal/000000010000000B000000F3 /backup/archive/000000010000000B000000F3
 
